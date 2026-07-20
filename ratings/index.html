@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Ajax Rating</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+        <!-- Rating css -->
+        <link rel="stylesheet" href="assets/themes/rating.css">
+
+        <!-- App css -->
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+        <link href="assets/css/icons.css" rel="stylesheet" type="text/css" />
+        <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+
+        <script src="assets/js/jquery-3.4.1.min.js"></script>
+
+        <script src="Default_Rating/script.js"></script>
+        <script src="Current_Rating/script.js"></script>
+        <script src="Css_Stars/script.js"></script>
+        <script src="Example_Square/script.js"></script>
+        <script src="Example_Reversed/script.js"></script>
+        <script src="Example_Horizontal/script.js"></script>
+
+
+    </head>
+
+    <body>
+                <div class="container mt-5">
+
+                        <div class="col-10 mx-auto">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-lg-4">
+                                            <div class="p-4">
+                                                
+                                                <select id="example-fontawesome" name="default_rating">
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">3</option>
+                                                    <option value="4">4</option>
+                                                    <option value="5">5</option>
+                                                </select>
+                                                <div>
+                                                    Total Rating: <span id="DefaultRatingCount"></span>
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+
+                                       
+                                    </div><!--end row-->
+                                </div><!--end card-body-->
+                            </div><!--end card-->
+                            <div id="msg" class="col-lg-4 mx-auto  mt-3"></div>
+                        </div> <!-- end col -->
+
+
+                </div><!-- container -->
+
+        <!-- Bootstrap rating js -->
+        <script src="assets/js/jquery.barrating.min.js"></script>
+        <script src="assets/js/jquery.rating.init.js"></script>
+
+    </body>
+</html>
